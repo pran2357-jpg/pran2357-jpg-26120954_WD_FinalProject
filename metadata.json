@@ -1,0 +1,6 @@
+{
+  "name": "Your Bridal Studio",
+  "description": "Bridal beauty studio offering mehendi, bridal makeup, saree draping and pre-pleating, and bridal shoots.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
